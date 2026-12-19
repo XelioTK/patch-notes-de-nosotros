@@ -195,5 +195,5 @@ export const PLAN = {
 };
 
 export const HEARTBEAT = {
-  secret: '«FREEPI_SECRET:SECRET_12»',
+  secret: 'Si estás leyendo esto, es oficial: te quiero. P.D. El PIN <3 sigue latiendo por ti (y el SERIAL dice OK). — Alexander & Jennyfer',
 };
