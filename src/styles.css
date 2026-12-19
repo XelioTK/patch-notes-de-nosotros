@@ -685,6 +685,49 @@ main {
   border-color: color-mix(in srgb, var(--accent) 45%, transparent);
 }
 
+.ggroup {
+  margin-bottom: clamp(36px, 5vw, 64px);
+}
+
+.ggroup:last-of-type {
+  margin-bottom: 0;
+}
+
+.ggroup__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 16px;
+  padding-bottom: 14px;
+  margin-bottom: clamp(16px, 2.2vw, 24px);
+  border-bottom: 1px solid var(--line);
+}
+
+.ggroup__title {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+  font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.ggroup__count {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+
+.ggroup__blurb {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-dim);
+}
+
 .videos {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
