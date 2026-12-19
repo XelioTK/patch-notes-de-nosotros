@@ -33,37 +33,37 @@ export type Photo = {
 
 export const PHOTOS: Photo[] = [
   // ---------- Los dos ----------
-  { id: 'p01', src: 'media/photos/p01.webp', alt: 'Los dos con las frentes juntas en un parque', caption: 'Frente con frente: nosotros bien aztecas, modo ternura activado.', group: 'los-dos', both: true },
-  { id: 'p02', src: 'media/photos/p02.webp', alt: 'Él con cara seria y ella sacando la lengua bajo un árbol', caption: 'Él en modo filósofo, ella en modo caos. Nosotros bien aztecas.', group: 'los-dos', both: true },
-  { id: 'p03', src: 'media/photos/p03.webp', alt: 'Los dos haciendo el signo del rock frente a una pared de ladrillo', caption: 'Primera selfie de pareja con actitud de banda de rock fracasada 🤘', group: 'los-dos', both: true },
-  { id: 'p04', src: 'media/photos/p04.webp', alt: 'Los dos en una banqueta; ella recostada sobre él', caption: 'Él: "solo 5 minutos". Ella: dormida. Nosotros bien aztecas.', group: 'los-dos', both: true },
-  { id: 'p05', src: 'media/photos/p05.webp', alt: 'Selfie de los dos en una plaza mojada por la lluvia', caption: 'Plaza mojada y nosotros en modo puchero: la humedad es nuestra.', group: 'los-dos', both: true },
-  { id: 'p06', src: 'media/photos/p06.webp', alt: 'Selfie de los dos muy de cerca con una mano en la cabeza', caption: 'Cuando te preguntan si ya comieron y contestas con la cara 😐', group: 'los-dos', both: true },
+  { id: 'p01', src: 'media/photos/p01.webp', alt: 'Los dos con las frentes juntas en un parque', caption: 'Frente con frente, aún sin ser novios: ternura activada y tú con cara de "¿qué me ves?"', group: 'los-dos', both: true },
+  { id: 'p02', src: 'media/photos/p02.webp', alt: 'Él con cara seria y ella sacando la lengua bajo un árbol', caption: 'Él en modo filósofo, ella en modo caos: no sabíamos ni qué hacer, pero ahí estábamos.', group: 'los-dos', both: true },
+  { id: 'p03', src: 'media/photos/p03.webp', alt: 'Los dos haciendo el signo del rock frente a una pared de ladrillo', caption: 'Primera selfie de pareja con actitud de banda de rock fracasada 🤘 (mi pelo venía de fiesta aparte).', group: 'los-dos', both: true },
+  { id: 'p04', src: 'media/photos/p04.webp', alt: 'Los dos en una banqueta; ella recostada sobre él', caption: '"Solo 5 minutos", dijiste... y terminaste dormida. Una de nuestras primeras salidas juntos.', group: 'los-dos', both: true },
+  { id: 'p05', src: 'media/photos/p05.webp', alt: 'Selfie de los dos en una plaza mojada por la lluvia', caption: 'Selfie en la plaza mojada, con pucheros incluidos: un día de lluvia que salió perfecto.', group: 'los-dos', both: true },
+  { id: 'p06', src: 'media/photos/p06.webp', alt: 'Selfie de los dos muy de cerca con una mano en la cabeza', caption: 'La cara de "ya comimos" después de un buen festín 😐', group: 'los-dos', both: true },
   { id: 'p07', src: 'media/photos/p07.webp', alt: 'Los dos dándose un beso en primer plano', caption: 'POV: el beso salió en 4K sin filtro.', group: 'los-dos', both: true },
-  { id: 'p08', src: 'media/photos/p08.webp', alt: 'Los dos abrazados y sonriendo en interiores', caption: 'La selfie oficial de "sí, somos novios" (ya cásense).', group: 'los-dos', both: true },
+  { id: 'p08', src: 'media/photos/p08.webp', alt: 'Los dos abrazados y sonriendo en interiores', caption: 'La selfie oficial de "sí, somos novios" (ya cásense). En el cine no esperábamos ese flash 😅', group: 'los-dos', both: true },
   { id: 'p11', src: 'media/photos/p11.webp', alt: 'Ella haciendo pucheros y él sonriendo', caption: 'Ella: "no estoy enojada". Él: a poco sí, vrg 😾', group: 'los-dos', both: true },
   { id: 'p12', src: 'media/photos/p12.webp', alt: 'Los dos besándose bajo luces de navidad', caption: 'Besito edición navidad: puro amor, cero presupuesto.', group: 'los-dos', both: true },
-  { id: 'p13', src: 'media/photos/p13.webp', alt: 'Los dos con suéteres a juego de noche', caption: 'Suéteres a juego: oficialmente cursis, con todo el respeto que merecemos.', group: 'los-dos', both: true },
+  { id: 'p13', src: 'media/photos/p13.webp', alt: 'Los dos con suéteres a juego de noche', caption: 'Suéteres a juego: oficialmente cursis (y no, no combinan con nada).', group: 'los-dos', both: true },
   { id: 'p14', src: 'media/photos/p14.webp', alt: 'Primerísimo plano de un puchero', caption: 'Puchero en primerísimo plano: así se ve el amor en 4K.', group: 'los-dos', both: true },
-  { id: 'p15', src: 'media/photos/p15.webp', alt: 'Él haciendo pucheros frente a una piñata gigante de feria', caption: 'Él con cara de bebé enojado frente al moai de la feria. Nosotros bien aztecas.', group: 'los-dos', both: true },
-  { id: 'p16', src: 'media/photos/p16.webp', alt: 'Los dos frente a una piñata gigante de feria', caption: 'Nosotros bien aztecas: feria, piñata gigante y amor de barrio.', group: 'los-dos', both: true },
+  { id: 'p15', src: 'media/photos/p15.webp', alt: 'Él haciendo pucheros frente a un moai de feria en Amealco', caption: 'En Amealco, Pueblo Mágico: cara de bebé enojado frente al moai de la feria.', group: 'los-dos', both: true },
+  { id: 'p16', src: 'media/photos/p16.webp', alt: 'Los dos frente a una piñata gigante de feria', caption: 'Feria, piñata gigante y tu compañía: me la pasé increíble ese día. Gracias por acompañarme, amor.', group: 'los-dos', both: true },
 
   // ---------- Con amigos ----------
-  { id: 'p09', src: 'media/photos/p09.webp', alt: 'Selfie de los dos en una parada, con una amiga al fondo', caption: 'Selfie de dos, con la amiga en su mundo al fondo. ¿Y el respeto?', group: 'amigos', both: true, friends: true },
-  { id: 'p10', src: 'media/photos/p10.webp', alt: 'Selfie de los dos con una tercera persona de fondo', caption: 'Nosotros bien aztecas y el compa de fondo haciéndose el invisible.', group: 'amigos', both: true, friends: true },
+  { id: 'p09', src: 'media/photos/p09.webp', alt: 'Selfie de los dos en una parada, con una amiga al fondo', caption: 'Selfie de dos en la parada, con la amiga en su mundo al fondo.', group: 'amigos', both: true, friends: true },
+  { id: 'p10', src: 'media/photos/p10.webp', alt: 'Selfie de los dos con una tercera persona de fondo', caption: 'Nosotros en primer plano y el compa de fondo haciéndose el invisible.', group: 'amigos', both: true, friends: true },
 
   // ---------- Momentos ----------
   { id: 'p18', src: 'media/photos/p18.webp', alt: 'Ella sonriendo de oreja a oreja junto a una ventana', caption: 'Sonrisa que arregla el día (y la que me convenció).', group: 'momentos' },
-  { id: 'p20', src: 'media/photos/p20.webp', alt: 'Caja de regalo artesanal con el logo de Hot Wheels, algodón iluminado y tira de fotos', caption: 'Regalo hecho a mano: Hot Wheels, luces LED y tira de fotos nuestras. ¿Y el respeto? Aquí no hay, puro amor.', group: 'momentos' },
-  { id: 'p27', src: 'media/photos/p27.webp', alt: 'Sobre de papel kraft decorado con la etiqueta "feliz día del novio" y un chocolate', caption: 'El sobre dice "feliz día del novio ♡ te amo" y trae chocolate. Tiernos, pero bien aztecas.', group: 'momentos' },
+  { id: 'p20', src: 'media/photos/p20.webp', alt: 'Caja de regalo artesanal con el logo de Hot Wheels, algodón iluminado y tira de fotos', caption: 'Regalo hecho a mano: Hot Wheels, luces LED y una tira de fotos nuestras. Puro amor.', group: 'momentos' },
+  { id: 'p27', src: 'media/photos/p27.webp', alt: 'Sobre de papel kraft decorado con la etiqueta "feliz día del novio" y un chocolate', caption: 'El sobre dice "feliz día del novio ♡ te amo" y trae chocolate. Tiernos y cursis, como debe ser.', group: 'momentos' },
 
   // ---------- Caos ----------
   { id: 'p17', src: 'media/photos/p17.webp', alt: 'Ella en el baño con el pelo en dos chonguitos y espuma, cara de enojo', caption: 'Mascarilla, dos chonguitos y cara de enojo: beauty influencer fracasada.', group: 'caos' },
-  { id: 'p19', src: 'media/photos/p19.webp', alt: 'Ella sosteniendo una torta gigante en una fonda', caption: 'La torta más grande que la dignidad. ¿Y el respeto? Se lo comió la torta.', group: 'caos' },
+  { id: 'p19', src: 'media/photos/p19.webp', alt: 'Ella sosteniendo una torta gigante en una fonda', caption: 'Ella y una torta gigante en la fonda: nos la comimos toda.', group: 'caos' },
   { id: 'p21', src: 'media/photos/p21.webp', alt: 'Ella tirada boca abajo en el piso tapándose la cara con la sudadera', caption: 'Cuando dices "ya me voy" y te quedas 3 horas más.', group: 'caos' },
-  { id: 'p22', src: 'media/photos/p22.webp', alt: 'Ella sacando la lengua azul con un suéter rosa de gato', caption: 'Lengua azul: ¿y el respeto? Se lo comió el dulce.', group: 'caos' },
+  { id: 'p22', src: 'media/photos/p22.webp', alt: 'Ella sacando la lengua azul con un suéter rosa de gato', caption: 'Lengua azul de tanto dulce y suéter de gato: caos puro.', group: 'caos' },
   { id: 'p23', src: 'media/photos/p23.webp', alt: 'Ella comiendo espagueti frente a la computadora', caption: 'Espagueti frente a la PC: cocinando el próximo meme.', group: 'caos' },
-  { id: 'p24', src: 'media/photos/p24.webp', alt: 'Ella con filtro de perrito de orejas grandes y lengua afuera', caption: 'Filtro de perrito + cara de a poco sí, vrg 🐶 (sí, es de TikTok).', group: 'caos' },
+  { id: 'p24', src: 'media/photos/p24.webp', alt: 'Ella con filtro de perrito de orejas grandes y lengua afuera', caption: 'Filtro de perrito con orejas gigantes y lengua afuera 🐶 (sí, es de TikTok).', group: 'caos' },
   { id: 'p25', src: 'media/photos/p25.webp', alt: 'Un perro con la nariz pegada a la cámara', caption: 'Cuando le dices "a ver la nariz" y te la manda en 4K.', group: 'caos' },
   { id: 'p26', src: 'media/photos/p26.webp', alt: 'Ella con ojos bien abiertos sosteniendo un celular con funda rosa', caption: 'Ojos bien abiertos de "¿me compras un regalito?". Funcionó.', group: 'caos' },
   { id: 'p28', src: 'media/photos/p28.webp', alt: 'Ella con pucheros frente a una pared de ladrillo', caption: 'Pucheros profesionales, edición pared de ladrillo.', group: 'caos' },
@@ -81,13 +81,13 @@ export type Video = {
 
 export const VIDEOS: Video[] = [
   // Los dos
-  { id: 'v01', src: 'media/videos/v01.mp4', poster: 'media/posters/v01.webp', caption: 'El abrazo que resume todo: yo besándole la cabeza y tú en modo serio.', group: 'los-dos', both: true },
-  { id: 'v02', src: 'media/videos/v02.mp4', poster: 'media/posters/v02.webp', caption: 'La cueva: escritorio, compu y selfie de los dos. Nosotros bien aztecas.', group: 'los-dos', both: true },
+  { id: 'v01', src: 'media/videos/v01.mp4', poster: 'media/posters/v01.webp', caption: 'El abrazo que lo resume todo: un beso en la cabeza y tu cara de seria.', group: 'los-dos', both: true },
+  { id: 'v02', src: 'media/videos/v02.mp4', poster: 'media/posters/v02.webp', caption: 'La cueva: escritorio, compu y selfie de los dos en casa de un amigo.', group: 'los-dos', both: true },
   { id: 'v03', src: 'media/videos/v03.mp4', poster: 'media/posters/v03.webp', caption: 'La selfie frente a la app de la cámara: puchero nivel profesional.', group: 'los-dos', both: true },
-  { id: 'v05', src: 'media/videos/v05.mp4', poster: 'media/posters/v05.webp', caption: 'Ella dormidita en mi regazo, yo de almohada oficial con mano incluida.', group: 'los-dos', both: true },
+  { id: 'v05', src: 'media/videos/v05.mp4', poster: 'media/posters/v05.webp', caption: 'Ella dormidita en mi regazo y yo de almohada oficial, con mano incluida. Te amo mucho.', group: 'los-dos', both: true },
 
   // Con amigos
-  { id: 'v04', src: 'media/videos/v04.mp4', poster: 'media/posters/v04.webp', caption: 'Pizza con los compas en la plaza: ¿y el respeto? Se lo comieron con todo y caja.', group: 'amigos', friends: true },
+  { id: 'v04', src: 'media/videos/v04.mp4', poster: 'media/posters/v04.webp', caption: 'Pizza con los compas en la plaza: se la comieron con todo y caja.', group: 'amigos', friends: true },
   { id: 'v07', src: 'media/videos/v07.mp4', poster: 'media/posters/v07.webp', caption: 'Filtro de gato y el amigo asomándose a la fuerza: quítate, we.', group: 'amigos', friends: true },
   { id: 'v10', src: 'media/videos/v10.mp4', poster: 'media/posters/v10.webp', caption: 'Filtro de perrito en la azotea y el compa de azul ignorándome olímpicamente.', group: 'amigos', friends: true },
 
