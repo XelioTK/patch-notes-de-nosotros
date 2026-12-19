@@ -11,6 +11,7 @@ export default function Deploy() {
       description: PLAN.detail,
       location: PLAN.place,
       datetime: PLAN.datetime,
+      durationMinutes: PLAN.durationMinutes,
     });
     const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
     const url = URL.createObjectURL(blob);

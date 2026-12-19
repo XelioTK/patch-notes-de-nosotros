@@ -76,8 +76,7 @@ export default function App() {
         </div>
         <p className="footer__note">
           Compilado con cariño y sin warnings. Hecho para {SITE.nameB}, con la esperanza de que
-          se ría al ver el diff. · Próxima release: {PLAN.dateLabel.split('·')[0].trim()} (y las
-          que hagan falta).
+          se ría al ver el diff. · Próxima release: {PLAN.dateLabel.toLowerCase()}.
         </p>
         <p className="footer__hint">
           pista: pulsa el LED tres veces · o abre la consola (F12) ·

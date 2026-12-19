@@ -3,59 +3,70 @@ export const SITE = {
   codename: 'Patch Notes de Nosotros',
   nameA: 'Alexander',
   nameB: 'Jennyfer',
-  /** Primer día de "nosotros" (formato YYYY-MM-DD). Hoy (19 dic 2026) es el día 90. */
+  /** Primer día de "nosotros" (YYYY-MM-DD). Hoy (19 dic 2026) es el día 90. */
   startDate: '2026-09-21',
   tagline: 'Tres meses de commits, cero errores fatales.',
 };
 
 export const BOOT_LINES = [
   '> ./init nosotros --v0.3.0',
-  'cargando recuerdos ......... 184 archivos',
-  'compilando caricias ....... OK',
-  'verificando chistes internos  OK',
-  'PIN <3 ................... HEARTBEAT',
-  'SERIAL ................... OK',
+  'cargando recuerdos ..... 184 archivos',
+  'compilando caricias .... OK',
+  'verificando chistes .... OK',
+  'PIN <3 ................. HEARTBEAT',
+  'SERIAL ................. OK',
 ];
+
+export type GroupId = 'los-dos' | 'amigos' | 'caos' | 'momentos';
 
 export type Photo = {
   id: string;
   src: string;
   alt: string;
   caption: string;
-  tag: 'nosotros' | 'caos';
+  group: GroupId;
   /** true = foto donde salimos los dos */
   both?: boolean;
+  /** true = aparece algún amigo o amiga en la foto */
+  friends?: boolean;
 };
 
 export const PHOTOS: Photo[] = [
-  { id: 'p10', src: 'media/photos/p10.webp', alt: 'Los dos mejilla con mejilla bajo el cielo azul', caption: 'Día de cielo azul y caras de felicidad no negociable.', tag: 'nosotros', both: true },
-  { id: 'p08', src: 'media/photos/p08.webp', alt: 'Los dos sonriendo juntos frente a una pared', caption: 'La foto oficial de "sí, somos novios".', tag: 'nosotros', both: true },
-  { id: 'p11', src: 'media/photos/p11.webp', alt: 'Ella haciendo pucheros y él con cara seria', caption: 'Ella: pucheros. Él: cero idea de qué está pasando.', tag: 'nosotros', both: true },
-  { id: 'p12', src: 'media/photos/p12.webp', alt: 'Los dos besándose bajo luces de navidad', caption: 'Luces de navidad y un beso que salió bien a la primera.', tag: 'nosotros', both: true },
-  { id: 'p01', src: 'media/photos/p01.webp', alt: 'Los dos con la frente pegada en un parque', caption: 'Frente con frente: modo ternura desbloqueado.', tag: 'nosotros', both: true },
-  { id: 'p02', src: 'media/photos/p02.webp', alt: 'Él detrás de ella mientras ella saca la lengua', caption: 'Ella saca la lengua, él sonríe: reparto de roles perfecto.', tag: 'caos', both: true },
-  { id: 'p03', src: 'media/photos/p03.webp', alt: 'Los dos haciendo el signo del rock', caption: 'Primera selfie de pareja con actitud de banda de rock.', tag: 'nosotros', both: true },
-  { id: 'p04', src: 'media/photos/p04.webp', alt: 'Los dos sentados en la banqueta con su brazo sobre ella', caption: 'Banqueta, calle y su brazo: suficiente para ser feliz.', tag: 'nosotros', both: true },
-  { id: 'p05', src: 'media/photos/p05.webp', alt: 'Selfie en la calle con ella haciendo cara graciosa', caption: 'Cara graciosa nivel: esconder la risa y fallar.', tag: 'caos', both: true },
-  { id: 'p06', src: 'media/photos/p06.webp', alt: 'Selfie graciosa de los dos en la calle', caption: 'Timing cómico: 10/10.', tag: 'caos', both: true },
-  { id: 'p07', src: 'media/photos/p07.webp', alt: 'Los dos dándose un beso en primer plano', caption: 'Pequeño detalle: siempre encontramos el ángulo.', tag: 'nosotros', both: true },
-  { id: 'p09', src: 'media/photos/p09.webp', alt: 'Selfie de los dos en una calle de la ciudad', caption: 'Perdidos en la ciudad pero encontrados el uno en el otro.', tag: 'nosotros', both: true },
-  { id: 'p13', src: 'media/photos/p13.webp', alt: 'Los dos con suéteres a juego en la calle de noche', caption: 'Suéteres a juego: oficialmente cursis (y orgullosos).', tag: 'nosotros', both: true },
-  { id: 'p14', src: 'media/photos/p14.webp', alt: 'Los dos haciendo pucheros juntos', caption: 'Dos pucheros sincronizados: récord mundial.', tag: 'caos', both: true },
-  { id: 'p15', src: 'media/photos/p15.webp', alt: 'Los dos en una feria con piñatas de fondo', caption: 'Feria, piñatas y él poniendo cara de bebé enojado.', tag: 'caos', both: true },
-  { id: 'p16', src: 'media/photos/p16.webp', alt: 'Los dos frente a una piñata gigante', caption: 'Feria, piñatas y nosotros dos: plan redondo.', tag: 'nosotros', both: true },
-  { id: 'p17', src: 'media/photos/p17.webp', alt: 'Ella con espuma en el pelo haciendo cara de enojo', caption: 'Shampoo, dos chonguitos y cero arrepentimiento.', tag: 'caos' },
-  { id: 'p18', src: 'media/photos/p18.webp', alt: 'Ella sonriendo de oreja a oreja', caption: 'Sonrisa que arregla cualquier día.', tag: 'nosotros' },
-  { id: 'p19', src: 'media/photos/p19.webp', alt: 'Ella sosteniendo un sándwich gigante', caption: 'Sándwich del tamaño de su cara. Prioridades claras.', tag: 'caos' },
-  { id: 'p20', src: 'media/photos/p20.webp', alt: 'Caja de regalo con corazón de algodón y Hot Wheels', caption: 'Regalo hecho a mano: corazón iluminado incluido.', tag: 'nosotros' },
-  { id: 'p21', src: 'media/photos/p21.webp', alt: 'Ella doblada hacia el piso tapándose la cara', caption: 'Se rindió. Aplastada por el ridículo y la risa.', tag: 'caos' },
-  { id: 'p22', src: 'media/photos/p22.webp', alt: 'Ella sacando la lengua de color azul', caption: 'Lengua azul: una prueba de que el postre estuvo bueno.', tag: 'caos' },
-  { id: 'p23', src: 'media/photos/p23.webp', alt: 'Ella comiendo espagueti frente a la computadora', caption: 'Espagueti + PC: él como filósofo no aplica.', tag: 'caos' },
-  { id: 'p24', src: 'media/photos/p24.webp', alt: 'Ella con filtro de perrito de orejas grandes', caption: 'Filtro de perrito: trampa ilegal de ternura.', tag: 'caos' },
-  { id: 'p25', src: 'media/photos/p25.webp', alt: 'Un perrito con la nariz pegada a la cámara', caption: 'El verdadero protagonista del chat.', tag: 'caos' },
-  { id: 'p26', src: 'media/photos/p26.webp', alt: 'Ella mirando la cámara con ojos enormes', caption: 'Ojos de "¿me compras un regalito?". Funcionó.', tag: 'caos' },
-  { id: 'p27', src: 'media/photos/p27.webp', alt: 'Regalo envuelto en papel craft con cinta azul', caption: 'Detalle que se ve a leguas: sí, soy de los que guardan.', tag: 'nosotros' },
-  { id: 'p28', src: 'media/photos/p28.webp', alt: 'Ella con pucheros frente a una pared de ladrillo', caption: 'Pucheros profesionales, edición pared de ladrillo.', tag: 'caos' },
+  // ---------- Los dos ----------
+  { id: 'p01', src: 'media/photos/p01.webp', alt: 'Los dos con las frentes juntas en un parque', caption: 'Frente con frente: nosotros bien aztecas, modo ternura activado.', group: 'los-dos', both: true },
+  { id: 'p02', src: 'media/photos/p02.webp', alt: 'Él con cara seria y ella sacando la lengua bajo un árbol', caption: 'Él en modo filósofo, ella en modo caos. Nosotros bien aztecas.', group: 'los-dos', both: true },
+  { id: 'p03', src: 'media/photos/p03.webp', alt: 'Los dos haciendo el signo del rock frente a una pared de ladrillo', caption: 'Primera selfie de pareja con actitud de banda de rock fracasada 🤘', group: 'los-dos', both: true },
+  { id: 'p04', src: 'media/photos/p04.webp', alt: 'Los dos en una banqueta; ella recostada sobre él', caption: 'Él: "solo 5 minutos". Ella: dormida. Nosotros bien aztecas.', group: 'los-dos', both: true },
+  { id: 'p05', src: 'media/photos/p05.webp', alt: 'Selfie de los dos en una plaza mojada por la lluvia', caption: 'Plaza mojada y nosotros en modo puchero: la humedad es nuestra.', group: 'los-dos', both: true },
+  { id: 'p06', src: 'media/photos/p06.webp', alt: 'Selfie de los dos muy de cerca con una mano en la cabeza', caption: 'Cuando te preguntan si ya comieron y contestas con la cara 😐', group: 'los-dos', both: true },
+  { id: 'p07', src: 'media/photos/p07.webp', alt: 'Los dos dándose un beso en primer plano', caption: 'POV: el beso salió en 4K sin filtro.', group: 'los-dos', both: true },
+  { id: 'p08', src: 'media/photos/p08.webp', alt: 'Los dos abrazados y sonriendo en interiores', caption: 'La selfie oficial de "sí, somos novios" (ya cásense).', group: 'los-dos', both: true },
+  { id: 'p11', src: 'media/photos/p11.webp', alt: 'Ella haciendo pucheros y él sonriendo', caption: 'Ella: "no estoy enojada". Él: a poco sí, vrg 😾', group: 'los-dos', both: true },
+  { id: 'p12', src: 'media/photos/p12.webp', alt: 'Los dos besándose bajo luces de navidad', caption: 'Besito edición navidad: puro amor, cero presupuesto.', group: 'los-dos', both: true },
+  { id: 'p13', src: 'media/photos/p13.webp', alt: 'Los dos con suéteres a juego de noche', caption: 'Suéteres a juego: oficialmente cursis, con todo el respeto que merecemos.', group: 'los-dos', both: true },
+  { id: 'p14', src: 'media/photos/p14.webp', alt: 'Primerísimo plano de un puchero', caption: 'Puchero en primerísimo plano: así se ve el amor en 4K.', group: 'los-dos', both: true },
+  { id: 'p15', src: 'media/photos/p15.webp', alt: 'Él haciendo pucheros frente a una piñata gigante de feria', caption: 'Él con cara de bebé enojado frente al moai de la feria. Nosotros bien aztecas.', group: 'los-dos', both: true },
+  { id: 'p16', src: 'media/photos/p16.webp', alt: 'Los dos frente a una piñata gigante de feria', caption: 'Nosotros bien aztecas: feria, piñata gigante y amor de barrio.', group: 'los-dos', both: true },
+
+  // ---------- Con amigos ----------
+  { id: 'p09', src: 'media/photos/p09.webp', alt: 'Selfie de los dos en una parada, con una amiga al fondo', caption: 'Selfie de dos, con la amiga en su mundo al fondo. ¿Y el respeto?', group: 'amigos', both: true, friends: true },
+  { id: 'p10', src: 'media/photos/p10.webp', alt: 'Selfie de los dos con una tercera persona de fondo', caption: 'Nosotros bien aztecas y el compa de fondo haciéndose el invisible.', group: 'amigos', both: true, friends: true },
+
+  // ---------- Momentos ----------
+  { id: 'p18', src: 'media/photos/p18.webp', alt: 'Ella sonriendo de oreja a oreja junto a una ventana', caption: 'Sonrisa que arregla el día (y la que me convenció).', group: 'momentos' },
+  { id: 'p20', src: 'media/photos/p20.webp', alt: 'Caja de regalo artesanal con el logo de Hot Wheels, algodón iluminado y tira de fotos', caption: 'Regalo hecho a mano: Hot Wheels, luces LED y tira de fotos nuestras. ¿Y el respeto? Aquí no hay, puro amor.', group: 'momentos' },
+  { id: 'p27', src: 'media/photos/p27.webp', alt: 'Sobre de papel kraft decorado con la etiqueta "feliz día del novio" y un chocolate', caption: 'El sobre dice "feliz día del novio ♡ te amo" y trae chocolate. Tiernos, pero bien aztecas.', group: 'momentos' },
+
+  // ---------- Caos ----------
+  { id: 'p17', src: 'media/photos/p17.webp', alt: 'Ella en el baño con el pelo en dos chonguitos y espuma, cara de enojo', caption: 'Mascarilla, dos chonguitos y cara de enojo: beauty influencer fracasada.', group: 'caos' },
+  { id: 'p19', src: 'media/photos/p19.webp', alt: 'Ella sosteniendo una torta gigante en una fonda', caption: 'La torta más grande que la dignidad. ¿Y el respeto? Se lo comió la torta.', group: 'caos' },
+  { id: 'p21', src: 'media/photos/p21.webp', alt: 'Ella tirada boca abajo en el piso tapándose la cara con la sudadera', caption: 'Cuando dices "ya me voy" y te quedas 3 horas más.', group: 'caos' },
+  { id: 'p22', src: 'media/photos/p22.webp', alt: 'Ella sacando la lengua azul con un suéter rosa de gato', caption: 'Lengua azul: ¿y el respeto? Se lo comió el dulce.', group: 'caos' },
+  { id: 'p23', src: 'media/photos/p23.webp', alt: 'Ella comiendo espagueti frente a la computadora', caption: 'Espagueti frente a la PC: cocinando el próximo meme.', group: 'caos' },
+  { id: 'p24', src: 'media/photos/p24.webp', alt: 'Ella con filtro de perrito de orejas grandes y lengua afuera', caption: 'Filtro de perrito + cara de a poco sí, vrg 🐶 (sí, es de TikTok).', group: 'caos' },
+  { id: 'p25', src: 'media/photos/p25.webp', alt: 'Un perro con la nariz pegada a la cámara', caption: 'Cuando le dices "a ver la nariz" y te la manda en 4K.', group: 'caos' },
+  { id: 'p26', src: 'media/photos/p26.webp', alt: 'Ella con ojos bien abiertos sosteniendo un celular con funda rosa', caption: 'Ojos bien abiertos de "¿me compras un regalito?". Funcionó.', group: 'caos' },
+  { id: 'p28', src: 'media/photos/p28.webp', alt: 'Ella con pucheros frente a una pared de ladrillo', caption: 'Pucheros profesionales, edición pared de ladrillo.', group: 'caos' },
 ];
 
 export type Video = {
@@ -63,21 +74,29 @@ export type Video = {
   src: string;
   poster: string;
   caption: string;
-  tag: 'nosotros' | 'caos';
+  group: GroupId;
   both?: boolean;
+  friends?: boolean;
 };
 
 export const VIDEOS: Video[] = [
-  { id: 'v01', src: 'media/videos/v01.mp4', poster: 'media/posters/v01.webp', caption: 'El abrazo que resume todo.', tag: 'nosotros', both: true },
-  { id: 'v02', src: 'media/videos/v02.mp4', poster: 'media/posters/v02.webp', caption: 'Selfie de los dos en la habitación, con sonrisa de "nos estamos riendo de algo".', tag: 'nosotros', both: true },
-  { id: 'v03', src: 'media/videos/v03.mp4', poster: 'media/posters/v03.webp', caption: 'Posando frente a la cámara de la app. Futuro recuerdo favorito.', tag: 'nosotros', both: true },
-  { id: 'v04', src: 'media/videos/v04.mp4', poster: 'media/posters/v04.webp', caption: 'Pizza, hambre y esa cara de "¿ya está listo?".', tag: 'caos' },
-  { id: 'v05', src: 'media/videos/v05.mp4', poster: 'media/posters/v05.webp', caption: 'Amor del bueno: dormir con la cara pegada a la almohada.', tag: 'caos' },
-  { id: 'v06', src: 'media/videos/v06.mp4', poster: 'media/posters/v06.webp', caption: 'Blanco y negro + espuma en la barbilla = cinematografía.', tag: 'caos' },
-  { id: 'v07', src: 'media/videos/v07.mp4', poster: 'media/posters/v07.webp', caption: 'Orejas de gato y mucha luz: look de Halloween aprobado.', tag: 'caos' },
-  { id: 'v08', src: 'media/videos/v08.mp4', poster: 'media/posters/v08.webp', caption: 'Cena en casa, luz cálida, hambre real.', tag: 'nosotros' },
-  { id: 'v09', src: 'media/videos/v09.mp4', poster: 'media/posters/v09.webp', caption: 'El "11" en la cabeza y pelo rojo: no preguntes.', tag: 'caos' },
-  { id: 'v10', src: 'media/videos/v10.mp4', poster: 'media/posters/v10.webp', caption: 'Orejas de gato en la calle: el cosplay empieza temprano.', tag: 'caos' },
+  // Los dos
+  { id: 'v01', src: 'media/videos/v01.mp4', poster: 'media/posters/v01.webp', caption: 'El abrazo que resume todo: yo besándole la cabeza y tú en modo serio.', group: 'los-dos', both: true },
+  { id: 'v02', src: 'media/videos/v02.mp4', poster: 'media/posters/v02.webp', caption: 'La cueva: escritorio, compu y selfie de los dos. Nosotros bien aztecas.', group: 'los-dos', both: true },
+  { id: 'v03', src: 'media/videos/v03.mp4', poster: 'media/posters/v03.webp', caption: 'La selfie frente a la app de la cámara: puchero nivel profesional.', group: 'los-dos', both: true },
+  { id: 'v05', src: 'media/videos/v05.mp4', poster: 'media/posters/v05.webp', caption: 'Ella dormidita en mi regazo, yo de almohada oficial con mano incluida.', group: 'los-dos', both: true },
+
+  // Con amigos
+  { id: 'v04', src: 'media/videos/v04.mp4', poster: 'media/posters/v04.webp', caption: 'Pizza con los compas en la plaza: ¿y el respeto? Se lo comieron con todo y caja.', group: 'amigos', friends: true },
+  { id: 'v07', src: 'media/videos/v07.mp4', poster: 'media/posters/v07.webp', caption: 'Filtro de gato y el amigo asomándose a la fuerza: quítate, we.', group: 'amigos', friends: true },
+  { id: 'v10', src: 'media/videos/v10.mp4', poster: 'media/posters/v10.webp', caption: 'Filtro de perrito en la azotea y el compa de azul ignorándome olímpicamente.', group: 'amigos', friends: true },
+
+  // Momentos
+  { id: 'v08', src: 'media/videos/v08.mp4', poster: 'media/posters/v08.webp', caption: 'Comiendo en la fondita: arroz rojo, milanesa y cara de "no me hablen".', group: 'momentos' },
+
+  // Caos
+  { id: 'v06', src: 'media/videos/v06.mp4', poster: 'media/posters/v06.webp', caption: 'Leche en blanco y negro: cine independiente o vaca, decide tú.', group: 'caos' },
+  { id: 'v09', src: 'media/videos/v09.mp4', poster: 'media/posters/v09.webp', caption: 'Bigote de sticker y emoji señalando: puro TikTok casero.', group: 'caos' },
 ];
 
 export type Milestone = {
@@ -116,9 +135,9 @@ export const MILESTONES: Milestone[] = [
   },
   {
     hash: 'f0e3b7',
-    date: '19 dic 2026',
+    date: '31 dic – 7 ene',
     title: 'release: v0.3.0 — tres meses',
-    body: 'Tres meses de risas, memes internos, comida compartida y fotos que no le enseñamos a nadie más. Este sitio es el changelog, pero el resumen es uno: gracias por existir.',
+    body: 'Tres meses de risas, memes internos, comida compartida y fotos que no le enseñamos a nadie más. Este sitio es el changelog, pero el resumen es uno: gracias por existir. La celebración oficial: del 31 de diciembre al 7 de enero.',
     before: 'contador: 0 meses',
     after: 'contador: 3 meses (y contando…)',
   },
@@ -151,7 +170,7 @@ export const MOODS: Mood[] = [
     label: 'modo hambre',
     accent: '#ffb454',
     accentSoft: 'rgba(255, 180, 84, 0.16)',
-    phrase: 'Pastel, tacos o lo que sea: mientras sea contigo.',
+    phrase: 'Torta, pastel o lo que sea: mientras sea contigo.',
     reading: '2.7 V · hambre',
   },
   {
@@ -164,15 +183,17 @@ export const MOODS: Mood[] = [
 ];
 
 export const PLAN = {
-  title: 'Cena + postre + foto nueva',
-  datetime: '2026-12-19T20:00:00',
-  dateLabel: 'Hoy · 19 de diciembre · 20:00',
+  title: 'Semana de celebraciones: 31 dic → 7 ene',
+  datetime: '2026-12-31T20:00:00',
+  /** Duración del evento en el .ics: 7 días */
+  durationMinutes: 7 * 24 * 60,
+  dateLabel: 'Del 31 de diciembre al 7 de enero',
   place: 'El lugar lo eliges tú al cruzar la puerta (yo llevo el postre)',
   detail:
-    'Plan sin overthinking: cenamos, pedimos el postre que más nos guste y nos tomamos una foto nueva para el siguiente changelog.',
+    'Plan sin overthinking: del 31 de diciembre al 7 de enero hay cena, postre, salida y foto nueva para el siguiente changelog.',
   icsFileName: '3-meses-alexander-jennyfer.ics',
 };
 
 export const HEARTBEAT = {
-  secret: 'Si estas leyendo esto, es oficial: te quiero. P.D. El PIN <3 late por ti.',
+  secret: '«FREEPI_SECRET:SECRET_12»',
 };

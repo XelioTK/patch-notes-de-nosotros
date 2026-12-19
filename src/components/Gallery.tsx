@@ -1,55 +1,56 @@
 import { useMemo, useState } from 'react';
-import { PHOTOS, VIDEOS, type Photo, type Video } from '../content';
+import { PHOTOS, VIDEOS, type GroupId, type Photo, type Video } from '../content';
 import { usePrefersReducedMotion } from '../lib';
 import Lightbox, { type LightboxItem } from './Lightbox';
 
-type GroupId = 'todos' | 'los-dos' | 'caos' | 'momentos';
+type Filter = 'todos' | GroupId;
 
 type Group = {
-  id: Exclude<GroupId, 'todos'>;
+  id: GroupId;
   label: string;
   blurb: string;
   photos: Photo[];
   videos: Video[];
 };
 
+const GROUP_META: { id: GroupId; label: string; blurb: string }[] = [
+  {
+    id: 'los-dos',
+    label: 'Los dos',
+    blurb: 'Las que nos tienen a los dos en el mismo cuadro.',
+  },
+  {
+    id: 'amigos',
+    label: 'Con amigos',
+    blurb: 'Ellos salieron de fondo (o de colados) en la foto.',
+  },
+  {
+    id: 'momentos',
+    label: 'Momentos',
+    blurb: 'Detalles y regalos que guardamos nosotros.',
+  },
+  {
+    id: 'caos',
+    label: 'Caos',
+    blurb: 'Risas, caras raras y cero dignidad.',
+  },
+];
+
 function buildGroups(): Group[] {
-  const isCaos = (p: { tag: string; both?: boolean }) => p.tag === 'caos' && !p.both;
-  const isDos = (p: { both?: boolean }) => !!p.both;
-  return [
-    {
-      id: 'los-dos',
-      label: 'Los dos',
-      blurb: 'Las que nos tienen a los dos en el mismo cuadro.',
-      photos: PHOTOS.filter(isDos),
-      videos: VIDEOS.filter(isDos),
-    },
-    {
-      id: 'caos',
-      label: 'Caos',
-      blurb: 'Risas, caras raras y cero dignidad.',
-      photos: PHOTOS.filter(isCaos),
-      videos: VIDEOS.filter(isCaos),
-    },
-    {
-      id: 'momentos',
-      label: 'Momentos',
-      blurb: 'Detalles sueltos que guardamos nosotros.',
-      photos: PHOTOS.filter((p) => !isDos(p) && !isCaos(p)),
-      videos: VIDEOS.filter((v) => !isDos(v) && !isCaos(v)),
-    },
-  ];
+  return GROUP_META.map((m) => ({
+    ...m,
+    photos: PHOTOS.filter((p) => p.group === m.id),
+    videos: VIDEOS.filter((v) => v.group === m.id),
+  }));
 }
 
-const FILTERS: { id: GroupId; label: string }[] = [
+const FILTERS: { id: Filter; label: string }[] = [
   { id: 'todos', label: 'todo' },
-  { id: 'los-dos', label: 'los dos' },
-  { id: 'caos', label: 'caos' },
-  { id: 'momentos', label: 'momentos' },
+  ...GROUP_META.map((m) => ({ id: m.id as Filter, label: m.label.toLowerCase() })),
 ];
 
 export default function Gallery() {
-  const [filter, setFilter] = useState<GroupId>('todos');
+  const [filter, setFilter] = useState<Filter>('todos');
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const reduced = usePrefersReducedMotion();
 
@@ -99,8 +100,8 @@ export default function Gallery() {
           Los archivos del corazón
         </h2>
         <p className="section__lede">
-          Agrupados por lo que son: primero nosotros dos, después el caos y al final los
-          detalles. Toca cualquier foto o video para verlo grande.
+          Agrupados por lo que son: primero nosotros dos, luego los compas que se colaron, los
+          detalles y al final el caos. Toca cualquier foto o video para verlo grande.
         </p>
         <div className="chips" role="group" aria-label="Filtrar recuerdos">
           {FILTERS.map((f) => (
@@ -118,11 +119,7 @@ export default function Gallery() {
       </header>
 
       {visible.map((group) => (
-        <section
-          key={group.id}
-          className="ggroup"
-          aria-labelledby={`grupo-${group.id}`}
-        >
+        <section key={group.id} className="ggroup" aria-labelledby={`grupo-${group.id}`}>
           <header className="ggroup__head">
             <h3 className="ggroup__title" id={`grupo-${group.id}`}>
               {group.label}
@@ -165,6 +162,8 @@ export default function Gallery() {
                         <path d="M6 3.5l10 6.5-10 6.5z" />
                       </svg>
                     </span>
+                    {v.both && <span className="badge badge--both">los dos</span>}
+                    {v.friends && <span className="badge badge--friends">con amigos</span>}
                   </button>
                   <figcaption className="vcard__cap">{v.caption}</figcaption>
                 </figure>
@@ -174,7 +173,7 @@ export default function Gallery() {
 
           <div className="masonry">
             {group.photos.map((p) => (
-              <figure key={p.id} className={`pcard pcard--${p.tag}`}>
+              <figure key={p.id} className="pcard">
                 <button
                   type="button"
                   className="pcard__btn"
@@ -189,6 +188,7 @@ export default function Gallery() {
                     decoding="async"
                   />
                   {p.both && <span className="badge badge--both">los dos</span>}
+                  {p.friends && <span className="badge badge--friends">con amigos</span>}
                 </button>
                 <figcaption className="pcard__cap">{p.caption}</figcaption>
               </figure>
